@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-28T09:40:50 IST" name="GroupSuite" finished-at="2026-05-28T09:41:02 IST" duration-ms="12424">
+    <groups>
+    </groups>
+    <test started-at="2026-05-28T09:40:50 IST" name="FirefoxTest" finished-at="2026-05-28T09:40:58 IST" duration-ms="8491">
+      <class name="simple.Multibrowser">
+        <test-method is-config="true" signature="beforeTest(java.lang.String)[pri:0, instance:simple.Multibrowser@1f9e9475]" started-at="2026-05-28T09:40:50 IST" name="beforeTest" finished-at="2026-05-28T09:40:56 IST" duration-ms="5766" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="login()[pri:0, instance:simple.Multibrowser@1f9e9475]" started-at="2026-05-28T09:40:56 IST" name="login" finished-at="2026-05-28T09:40:57 IST" duration-ms="1623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:simple.Multibrowser@1f9e9475]" started-at="2026-05-28T09:40:57 IST" name="afterTest" finished-at="2026-05-28T09:40:58 IST" duration-ms="1070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- simple.Multibrowser -->
+    </test> <!-- FirefoxTest -->
+    <test started-at="2026-05-28T09:40:59 IST" name="ChromeTest" finished-at="2026-05-28T09:41:02 IST" duration-ms="3866">
+      <class name="simple.Multibrowser">
+        <test-method is-config="true" signature="beforeTest(java.lang.String)[pri:0, instance:simple.Multibrowser@7098b907]" started-at="2026-05-28T09:40:59 IST" name="beforeTest" finished-at="2026-05-28T09:41:01 IST" duration-ms="2390" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="login()[pri:0, instance:simple.Multibrowser@7098b907]" started-at="2026-05-28T09:41:01 IST" name="login" finished-at="2026-05-28T09:41:02 IST" duration-ms="1282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:simple.Multibrowser@7098b907]" started-at="2026-05-28T09:41:02 IST" name="afterTest" finished-at="2026-05-28T09:41:02 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- simple.Multibrowser -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- GroupSuite -->
+</testng-results>
